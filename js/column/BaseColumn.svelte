@@ -35,9 +35,7 @@
 <div
 	bind:this={el}
 	id={elem_id}
-	class="column {elem_classes.join(' ')}"
-	class:compact={variant === "compact"}
-	class:panel={variant === "panel"}
+	class="column {variant} {elem_classes.join(' ')}"
 	class:hide={!visible}
 	style:flex-grow={scale}
 	style:min-width="calc(min({min_width}px, 100%))"
